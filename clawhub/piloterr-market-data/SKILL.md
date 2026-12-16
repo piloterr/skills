@@ -57,7 +57,7 @@ curl -sS -G "https://api.piloterr.com/v2/company" \
 | Search Amazon | `/v2/amazon/search` | `query` keyword, `domain` (`com`, `fr`, `de`, `co.uk`...), `page` | 100 |
 | One Amazon product | `/v2/amazon/product` | `query` ASIN, `domain` | 100 |
 | Search eBay | `/v2/ebay/search` | `query` keyword or eBay search URL, `page` | 300 |
-| Walmart search results | `/v2/walmart/search` | `query` full walmart.com search URL | 200 |
+| Walmart search results | `/v2/walmart/search` | `query` full walmart.com search URL | 100 |
 | One Walmart product | `/v2/walmart/product` | `query` walmart.com `/ip/` URL | 200 |
 
 ### Real estate
@@ -68,7 +68,7 @@ curl -sS -G "https://api.piloterr.com/v2/company" \
 | Realtor.com (US) | `/v2/realtor/search`, `/v2/realtor/property` | Realtor.com search or property URL | 200 |
 | Rightmove (UK) | `/v2/rightmove/search`, `/v2/rightmove/property` | UK place name or Rightmove URL | 200 |
 | Idealista (Spain, idealista.com) | `/v2/idealista/search`, `/v2/idealista/property` | Idealista search or property URL | 300 |
-| SeLoger (FR) | `/v2/seloger/search`, `/v2/seloger/property` | SeLoger search or property URL | 200 |
+| SeLoger (FR) | `/v2/seloger/search`, `/v2/seloger/property` | SeLoger search or property URL | 300 |
 | Leboncoin (FR) | `/v2/leboncoin/search`, `/v2/leboncoin/ad` | Leboncoin search or ad URL | 100 |
 
 Most property portals need a search URL rather than a keyword: build it on the portal with the user's filters, or ask the user to paste one.
