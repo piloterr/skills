@@ -32,6 +32,9 @@ npx skills add piloterr/skills --list
 | Skill | When to use |
 |-------|-------------|
 | **piloterr-company-research** | Look up a company by domain or name with Piloterr company and enrichment tools. |
+| **piloterr-dataflow** | Run a Piloterr endpoint over many rows (a file, a list, a URL or a search), once or on a schedule, with Piloterr Dataflow. |
+| **piloterr-dataflow-monitoring** | Watch prices, stock, rankings or company data over time with Dataflow: schedules, tracked fields, change alerts, webhooks and deliveries. |
+| **piloterr-dataflow-results** | Read a Dataflow run: progress, results, errors, exports, what changed since the previous run, retry of the failed rows. |
 | **piloterr-email-finder** | Find or verify professional emails with Piloterr email tools. |
 | **piloterr-jobs-search** | Search job boards such as Indeed, LinkedIn jobs, Upwork, and Google Jobs with Piloterr. |
 | **piloterr-people-search** | Fetch public professional profile details from Piloterr people and LinkedIn tools. |
@@ -40,6 +43,20 @@ npx skills add piloterr/skills --list
 | **piloterr-social-profiles** | Fetch public social profiles and posts such as LinkedIn, Instagram, X, and YouTube via Piloterr. |
 | **piloterr-web-search** | Run Piloterr web, news, and crawler tools for public pages and search results. |
 | **piloterr-website-capture** | Crawl, screenshot, detect tech, or unlock public pages with Piloterr site tools. |
+
+## Dataflow
+
+[Piloterr Dataflow](https://docs.piloterr.com/dataflow) calls one Piloterr endpoint for every row of a file, a
+list, a page or a search, once or on a schedule, and tells you what changed. The three `piloterr-dataflow*`
+skills drive it through the MCP server's `dataflow_*` tools; the agent's API key needs **Dataflow access**
+(**API → API keys** in the dashboard).
+
+Docs, endpoint catalogue, OpenAPI document and the same skills on their own:
+[piloterr/dataflow](https://github.com/piloterr/dataflow).
+
+```bash
+npx skills add piloterr/dataflow --all
+```
 
 ## Setup
 

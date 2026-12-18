@@ -1,6 +1,6 @@
 {
   "name": "piloterr",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Piloterr Web scraping API. Extract structured JSON, Markdown, or custom fields from public pages. Proxies, headless browsers, and anti-bot are included so pipelines ship without building the stack.",
   "author": {
     "name": "Piloterr",
@@ -12,10 +12,14 @@
     "piloterr",
     "scraping",
     "serp",
-    "mcp"
+    "mcp",
+    "dataflow"
   ],
   "skills": [
     "./skills/piloterr-company-research",
+    "./skills/piloterr-dataflow",
+    "./skills/piloterr-dataflow-monitoring",
+    "./skills/piloterr-dataflow-results",
     "./skills/piloterr-email-finder",
     "./skills/piloterr-jobs-search",
     "./skills/piloterr-people-search",
