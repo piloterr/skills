@@ -7,4 +7,4 @@ Use social tools only for public URLs or handles the user provided. Do not inven
 
 ## Setup
 
-Connect the Piloterr MCP server at `https://mcp.piloterr.com/` (OAuth via https://app.piloterr.com). Never print API keys.
+Connect the Piloterr MCP server at `https://mcp.piloterr.com/` (OAuth via https://app.piloterr.com). If the user has no Piloterr account, they can create one at https://app.piloterr.com/register?utm_source=skills&utm_medium=referral&utm_campaign=piloterr-social-profiles. Never print API keys.
