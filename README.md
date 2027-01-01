@@ -62,7 +62,7 @@ npx skills add piloterr/dataflow --all
 
 Extract structured JSON, Markdown, or custom fields from public pages. Proxies, headless browsers, and anti-bot are included so pipelines ship without building the stack.
 
-1. Create an account at [app.piloterr.com](https://app.piloterr.com).
+1. Create an account at [app.piloterr.com](https://app.piloterr.com/register?utm_source=skills&utm_medium=referral&utm_campaign=piloterr-skills).
 2. Connect the hosted MCP server at `https://mcp.piloterr.com/` (OAuth through the dashboard).
 3. API calls can also use an `x-api-key` header from the dashboard. Never print API keys.
 
